@@ -6,14 +6,14 @@ import { useEffect, useState } from "react";
 import { useLanguage } from "@/context/LanguageContext";
 
 const RELEASE = {
-  title: "banale baddie",
-  cover: "/images/albums/banale-baddie.jpg",
-  link: "https://ffm.to/banalebaddie",
+  title: "projet de guitare abandonné",
+  cover: "/images/albums/projet-de-guitare-abandonne.jpg",
+  link: "https://ffm.to/projetdeguitareabandonne",
 };
 
 const COPY = {
-  fr: { kicker: "Nouveau single", out: "disponible maintenant", listen: "Écouter", close: "Fermer" },
-  en: { kicker: "New single", out: "out now", listen: "Listen", close: "Close" },
+  fr: { kicker: "Nouvel EP", out: "disponible maintenant", listen: "Écouter", close: "Fermer" },
+  en: { kicker: "New EP", out: "out now", listen: "Listen", close: "Close" },
 };
 
 export function ReleasePopup() {
@@ -78,7 +78,7 @@ export function ReleasePopup() {
             </div>
             <div className="px-6 py-6 text-center">
               <p className="text-[0.7rem] tracking-[0.2em] uppercase text-burgundy">{copy.kicker}</p>
-              <h2 className="mt-1 font-display text-4xl leading-tight">{RELEASE.title}</h2>
+              <h2 className="mt-1 font-display text-3xl leading-tight">{RELEASE.title}</h2>
               <p className="font-display text-lg italic text-ink/70">~{copy.out}~</p>
               <a
                 href={RELEASE.link}
